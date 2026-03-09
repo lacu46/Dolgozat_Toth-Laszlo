@@ -1,0 +1,7 @@
+C:\Users\tanulo\Downloads\Dolgozat_Tóth László (2026 03 09)\doga\doga\bin\Debug\doga.exe.config
+C:\Users\tanulo\Downloads\Dolgozat_Tóth László (2026 03 09)\doga\doga\bin\Debug\doga.exe
+C:\Users\tanulo\Downloads\Dolgozat_Tóth László (2026 03 09)\doga\doga\bin\Debug\doga.pdb
+C:\Users\tanulo\Downloads\Dolgozat_Tóth László (2026 03 09)\doga\doga\obj\Debug\1.feladat.csprojAssemblyReference.cache
+C:\Users\tanulo\Downloads\Dolgozat_Tóth László (2026 03 09)\doga\doga\obj\Debug\1.feladat.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\Downloads\Dolgozat_Tóth László (2026 03 09)\doga\doga\obj\Debug\doga.exe
+C:\Users\tanulo\Downloads\Dolgozat_Tóth László (2026 03 09)\doga\doga\obj\Debug\doga.pdb
